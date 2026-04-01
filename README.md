@@ -72,7 +72,7 @@ Raw Video → Optical Flow Extraction → Feature Matrix → HMM Segmentation �
 
 ## Team
 
-Araynah Dover · Jonathan Thuy · Kendall · Shanze Owais · (5-person team)  
+Araynah Dover · Jonathan Dela Cruz · Kendall Lesure · Vu Song Thuy, Nguyen · Shanze Owais · (5-person team)  
 Faculty Advisors: Dr. Justin Gambrell & Dr. Dirk Colbry — Michigan State University  
 Community Partner: Henry Ford Health System
 
